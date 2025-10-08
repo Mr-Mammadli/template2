@@ -1,0 +1,126 @@
+
+
+header{
+    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+header .myCon{
+    padding: 18px 48px;
+}
+
+header .logo a{
+    text-transform: uppercase;
+    font-size: 18px;
+    letter-spacing: 0.1rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: white;
+}
+
+header .account .nav-link{
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1rem;
+}
+
+header .account .nav-link a{
+    text-decoration: none;
+    color: rgb(150, 150, 150);
+    margin-left: 15px;
+}
+
+.z-in{
+    z-index: 2;
+}
+.masthead{
+    overflow: hidden;
+    position: relative;
+    padding-top: 215px;
+    padding-bottom: 160px;
+    background: linear-gradient(0deg, #ff6a00 0%, #ee0979 100%);
+}
+
+.masthead h1{
+    font-size: 96px;
+}
+
+.masthead h2{
+    font-size: 64px;
+    padding-bottom: 50px;
+}
+
+.masthead a{
+    font-size: 16px;
+    padding: 24px 48px;
+    background-color: #ee0979;
+    border-radius: 50px;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.abs-1{
+    width: 1440px;
+    height: 1440px;
+    left: -880px;
+    bottom: -880px;
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(0deg, #ee0979 0%, #ff6a00 100%);
+    z-index: 1;
+}
+
+.abs-2{
+    height: 800px;
+    width: 800px;
+    top: -400px;
+    right: -400px;
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(0deg, #ee0979 0%, #ff6a00 100%);
+    z-index: 1;
+}
+
+.abs-3{
+    height: 480px;
+    width: 480px;
+    top: -80px;
+    right: 35%;
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(0deg, #ee0979 0%, #ff6a00 100%);
+    z-index: 1;
+}
+
+.abs-4{
+    height: 320px;
+    width: 320px;
+    bottom: -160px;
+    right: 5%;
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(0deg, #ee0979 0%, #ff6a00 100%);
+    z-index: 1;
+}
+
+
+
+.row .p-5 img{
+    border-radius: 50%;
+    width: 90%;
+}
+
+.p-5 h2{
+    font-size: 50px;
+}
+
+.p-5 p{
+    font-size: 18px;
+}
